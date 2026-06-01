@@ -440,7 +440,7 @@ export const portfolioData = {
       image: '/pos_manager_real.png',
       description: 'Comprehensive Point of Sale management system for businesses, featuring inventory tracking and sales reports.',
       tech: ['Next.js', 'Tailwind CSS', 'Supabase', 'SQL & PostgreSQL'],
-      liveUrl: 'https://posmanager2026.vercel.app/login',
+      liveUrl: 'https://pos-crm-rho.vercel.app/',
       githubUrl: 'https://github.com/EDYCB2024/pos-manager1234',
     },
     {
