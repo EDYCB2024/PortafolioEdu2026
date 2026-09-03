@@ -18,7 +18,7 @@ export const translations = {
       title: 'Electronics Technician & Full-Stack Developer',
       location: 'Caracas, Venezuela',
       ageLabel: 'Age',
-      age: '28',
+      age: '29',
       downloadCV: 'Download CV',
     },
     nav: {
@@ -158,7 +158,7 @@ export const translations = {
       title: 'Técnico en Electrónica y Desarrollador Full Stack',
       location: 'Caracas, Venezuela',
       ageLabel: 'Edad',
-      age: '28',
+      age: '29',
       downloadCV: 'Descargar CV',
     },
     nav: {
@@ -300,7 +300,7 @@ export const profileData = {
   title: 'Técnico en Electrónica y Desarrollador Full Stack',
   avatar: '/eduardo-photo.png',
   email: 'edcastilloblanco@gmail.com',
-  age: '28',
+  age: '29',
   location: 'Caracas, Venezuela',
   social: {
     github: 'https://github.com/EDYCB2024',
@@ -449,7 +449,7 @@ export const portfolioData = {
       image: '/maravilla_peluches.png',
       description: 'Online store for high-quality plush toys with a friendly interface and secure checkout.',
       tech: ['Next.js', 'Tailwind CSS', 'Vercel'],
-      liveUrl: 'https://maravilla-peluches-v2.vercel.app/',
+      liveUrl: 'https://maravillapeluches.vercel.app/',
       githubUrl: 'https://github.com/EDYCB2024/maravilla-peluches',
     },
     {
