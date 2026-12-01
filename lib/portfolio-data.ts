@@ -251,7 +251,7 @@ export const portfolioContent: Record<Language, PortfolioContent> = {
       ctaProjects: 'Ver Proyectos',
       ctaCV: 'Descargar CV',
       ctaContact: 'Contactar',
-      locationLabel: 'Caracas, Venezuela · Remoto',
+      locationLabel: 'Caracas, Venezuela',
       degreeBadge: 'Ing. Informática · En curso',
       stats: [
         { value: '5+', label: 'Años en soporte y hardware' },
@@ -588,7 +588,7 @@ export const portfolioContent: Record<Language, PortfolioContent> = {
       ctaProjects: 'View Projects',
       ctaCV: 'Download CV',
       ctaContact: 'Get in Touch',
-      locationLabel: 'Caracas, Venezuela · Remote',
+      locationLabel: 'Caracas, Venezuela',
       degreeBadge: 'B.Sc. Computer Engineering · In Progress',
       stats: [
         { value: '5+', label: 'Years in tech support & POS' },
