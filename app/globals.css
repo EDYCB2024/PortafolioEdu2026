@@ -4,81 +4,53 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Improved light theme with softer colors and better contrast */
-  --background: oklch(0.99 0 0);
-  --foreground: oklch(0.15 0 0);
-  --card: oklch(0.98 0.005 240);
-  --card-foreground: oklch(0.15 0 0);
-  --popover: oklch(0.99 0 0);
-  --popover-foreground: oklch(0.15 0 0);
-  --primary: oklch(0.15 0 0);
-  --primary-foreground: oklch(0.99 0 0);
-  --secondary: oklch(0.96 0.01 240);
-  --secondary-foreground: oklch(0.15 0 0);
-  --muted: oklch(0.55 0 0);
-  --muted-foreground: oklch(0.45 0.01 240);
-  --accent: oklch(0.55 0.22 240);
+  --background: oklch(0.985 0.004 248);
+  --foreground: oklch(0.145 0.02 255);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0.02 255);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0.02 255);
+  --primary: oklch(0.18 0.025 255);
+  --primary-foreground: oklch(0.985 0.004 248);
+  --secondary: oklch(0.955 0.008 248);
+  --secondary-foreground: oklch(0.18 0.025 255);
+  --muted: oklch(0.93 0.008 248);
+  --muted-foreground: oklch(0.44 0.02 255);
+  --accent: oklch(0.51 0.21 255);
   --accent-foreground: oklch(0.99 0 0);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.98 0 0);
-  --border: oklch(0.9 0.01 240);
-  --input: oklch(0.9 0.01 240);
-  --ring: oklch(0.55 0.22 240);
-  --chart-1: oklch(0.4 0 0);
-  --chart-2: oklch(0.5 0 0);
-  --chart-3: oklch(0.6 0 0);
-  --chart-4: oklch(0.7 0 0);
-  --chart-5: oklch(0.8 0 0);
+  --border: oklch(0.895 0.01 248);
+  --input: oklch(0.895 0.01 248);
+  --ring: oklch(0.51 0.21 255);
   --radius: 0.75rem;
-  --sidebar: oklch(0.97 0.01 240);
-  --sidebar-foreground: oklch(0.15 0 0);
-  --sidebar-primary: oklch(0.15 0 0);
-  --sidebar-primary-foreground: oklch(0.99 0 0);
-  --sidebar-accent: oklch(0.93 0.01 240);
-  --sidebar-accent-foreground: oklch(0.15 0 0);
-  --sidebar-border: oklch(0.9 0.01 240);
-  --sidebar-ring: oklch(0.55 0.22 240);
 }
 
 .dark {
-  /* Updated accent color to blue instead of yellow */
-  --background: oklch(0.12 0.01 264);
-  --foreground: oklch(0.95 0 0);
-  --card: oklch(0.15 0.01 264);
-  --card-foreground: oklch(0.95 0 0);
-  --popover: oklch(0.15 0.01 264);
-  --popover-foreground: oklch(0.95 0 0);
-  --primary: oklch(0.95 0 0);
-  --primary-foreground: oklch(0.12 0.01 264);
-  --secondary: oklch(0.2 0.01 264);
-  --secondary-foreground: oklch(0.95 0 0);
-  --muted: oklch(0.4 0 0);
-  --muted-foreground: oklch(0.6 0 0);
-  --accent: oklch(0.65 0.2 240);
-  --accent-foreground: oklch(0.95 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
+  --background: oklch(0.125 0.018 258);
+  --foreground: oklch(0.96 0.006 248);
+  --card: oklch(0.165 0.02 258);
+  --card-foreground: oklch(0.96 0.006 248);
+  --popover: oklch(0.165 0.02 258);
+  --popover-foreground: oklch(0.96 0.006 248);
+  --primary: oklch(0.96 0.006 248);
+  --primary-foreground: oklch(0.125 0.018 258);
+  --secondary: oklch(0.21 0.022 258);
+  --secondary-foreground: oklch(0.95 0.006 248);
+  --muted: oklch(0.24 0.02 258);
+  --muted-foreground: oklch(0.69 0.018 252);
+  --accent: oklch(0.66 0.19 250);
+  --accent-foreground: oklch(0.11 0.02 258);
+  --destructive: oklch(0.45 0.16 25.7);
   --destructive-foreground: oklch(0.98 0 0);
-  --border: oklch(0.22 0.01 264);
-  --input: oklch(0.22 0.01 264);
-  --ring: oklch(0.65 0.2 240);
-  --chart-1: oklch(0.5 0 0);
-  --chart-2: oklch(0.6 0 0);
-  --chart-3: oklch(0.7 0 0);
-  --chart-4: oklch(0.8 0 0);
-  --chart-5: oklch(0.9 0 0);
-  --sidebar: oklch(0.15 0.01 264);
-  --sidebar-foreground: oklch(0.95 0 0);
-  --sidebar-primary: oklch(0.95 0 0);
-  --sidebar-primary-foreground: oklch(0.12 0.01 264);
-  --sidebar-accent: oklch(0.2 0.01 264);
-  --sidebar-accent-foreground: oklch(0.95 0 0);
-  --sidebar-border: oklch(0.22 0.01 264);
-  --sidebar-ring: oklch(0.65 0.2 240);
+  --border: oklch(0.25 0.022 258);
+  --input: oklch(0.25 0.022 258);
+  --ring: oklch(0.66 0.19 250);
 }
 
 @theme inline {
-  --font-sans: 'Geist', 'Geist Fallback';
-  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --font-sans: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -98,88 +70,78 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --color-chart-1: var(--chart-1);
-  --color-chart-2: var(--chart-2);
-  --color-chart-3: var(--chart-3);
-  --color-chart-4: var(--chart-4);
-  --color-chart-5: var(--chart-5);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground overflow-x-hidden;
+  }
+
+  button,
+  a {
+    touch-action: manipulation;
   }
 }
 
-/* Added scrollbar hiding utility for mobile navigation */
-@layer utilities {
-  .scrollbar-hide {
-    -ms-overflow-style: none;
-    scrollbar-width: none;
-  }
-  
-  .scrollbar-hide::-webkit-scrollbar {
-    display: none;
-  }
+/* Subtle engineering grid backdrop */
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--border) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--border) 55%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
 }
 
-/* Updated profile picture border animation to subtle shining effect */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
 @keyframes pulse-slow {
-  0%, 100% {
-    opacity: 0.3;
+  0%,
+  100% {
+    opacity: 0.45;
   }
   50% {
-    opacity: 0.8;
+    opacity: 0.9;
   }
 }
 
 .animate-pulse-slow {
-  animation: pulse-slow 3s ease-in-out infinite;
+  animation: pulse-slow 3.5s ease-in-out infinite;
 }
 
-/* Added marquee animations for proyectos and clients */
-@keyframes marquee {
-  0% {
-    transform: translateX(0);
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
-  100% {
-    transform: translateX(-50%);
+
+  .animate-pulse-slow,
+  .animate-pulse,
+  .animate-ping {
+    animation: none !important;
   }
-}
 
-@keyframes marquee-slow {
-  0% {
-    transform: translateX(0);
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-.animate-marquee {
-  animation: marquee 30s linear infinite;
-}
-
-.animate-marquee-slow {
-  animation: marquee-slow 40s linear infinite;
-}
-
-.animate-marquee:hover,
-.animate-marquee-slow:hover {
-  animation-play-state: paused;
 }

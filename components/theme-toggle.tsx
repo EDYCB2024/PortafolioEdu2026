@@ -5,16 +5,14 @@ import { useEffect, useState } from 'react'
 
 export function ThemeToggle() {
   const [theme, setTheme] = useState<'light' | 'dark'>('dark')
+  const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
-    // Check for saved theme preference or default to dark
+    setMounted(true)
     const savedTheme = localStorage.getItem('theme') as 'light' | 'dark' | null
-    if (savedTheme) {
-      setTheme(savedTheme)
-      document.documentElement.classList.toggle('dark', savedTheme === 'dark')
-    } else {
-      document.documentElement.classList.add('dark')
-    }
+    const initial = savedTheme ?? 'dark'
+    setTheme(initial)
+    document.documentElement.classList.toggle('dark', initial === 'dark')
   }, [])
 
   const toggleTheme = () => {
@@ -26,14 +24,16 @@ export function ThemeToggle() {
 
   return (
     <button
+      type="button"
       onClick={toggleTheme}
-      className="w-12 h-12 rounded-xl bg-card border border-border flex items-center justify-center hover:bg-accent hover:text-accent-foreground transition-colors shadow-lg"
-      aria-label="Toggle theme"
+      className="h-10 w-10 rounded-lg border border-border bg-card/80 text-foreground hover:border-accent/60 hover:text-accent transition-colors flex items-center justify-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      aria-label={theme === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}
+      title={theme === 'dark' ? 'Modo claro' : 'Modo oscuro'}
     >
-      {theme === 'dark' ? (
-        <Sun className="w-5 h-5 text-accent" />
+      {mounted && theme === 'light' ? (
+        <Moon className="w-4 h-4" />
       ) : (
-        <Moon className="w-5 h-5 text-accent" />
+        <Sun className="w-4 h-4" />
       )}
     </button>
   )
