@@ -34,7 +34,7 @@ export function HeroSection({ data }: HeroSectionProps) {
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-12 pb-16 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Column: Identity & Value Proposition */}
-          <div className="lg:col-span-7 space-y-6">
+          <div className="order-2 lg:order-1 lg:col-span-7 space-y-6">
             {/* Status Pill */}
             <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-accent/30 bg-accent/10 text-accent text-xs font-medium">
               <span className="relative flex h-2 w-2">
@@ -134,7 +134,7 @@ export function HeroSection({ data }: HeroSectionProps) {
           </div>
 
           {/* Right Column: Engineering Profile Card */}
-          <div className="lg:col-span-5">
+          <div className="order-1 lg:order-2 lg:col-span-5">
             <div className="relative rounded-2xl border border-border bg-card/90 backdrop-blur-sm p-5 sm:p-6 shadow-xl shadow-black/10">
               {/* Terminal Top Bar */}
               <div className="flex items-center justify-between pb-4 mb-5 border-b border-border/80">
